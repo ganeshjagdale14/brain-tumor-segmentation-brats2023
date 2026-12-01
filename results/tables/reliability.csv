@@ -1,0 +1,7 @@
+Measure,2D U-Net,3D U-Net,nnU-Net
+"TC failures, n (%)",15 (8.0),9 (4.8),5 (2.7)
+"ET failures, n (%)",9 (4.9),7 (3.8),4 (2.2)
+"Worst-10% mean Dice, TC",0.264,0.431,0.552
+"Worst-10% mean Dice, ET",0.434,0.468,0.573
+"Median Dice, TC",0.951,0.958,0.962
+Patients with ET,182,182,182
